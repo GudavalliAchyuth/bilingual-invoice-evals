@@ -6,8 +6,17 @@ import re
 from pathlib import Path
 
 
+def unique_documents(pairs):
+    documents = {}
+    for key, value in pairs:
+        if key in documents:
+            raise ValueError("duplicate document ID in export")
+        documents[key] = value
+    return documents
+
+
 def make_packets(source: str, prompts: str) -> dict[str, str]:
-    rows = json.loads(source)
+    rows = json.loads(source, object_pairs_hook=unique_documents)
     if not isinstance(rows, dict) or not rows:
         raise ValueError("expected a nonempty, unlabelled export")
     if any(not re.fullmatch("doc-[0-9a-f]{12}", key)
