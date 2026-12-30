@@ -222,5 +222,19 @@
       "tax": "1.02",
       "total": "21.22"
     }
+  },
+  {
+    "id": "mixed-prior-credit-reference",
+    "language": "mixed",
+    "challenge": "Distinguish a historical credit note reference and date from the current positive invoice",
+    "text": "ورشة نجمة الندى | Dewstar Paper Studio\nPrevious credit note (historical reference only) رقم الإشعار الدائن السابق: ٠٠٠٤١٧\nCredit note date 2026-04-02 — settled; not applied to this invoice\nفاتورة ضريبية حالية | Current tax invoice\nرقم الفاتورة الحالية: ٠٠٠٥٨٢\nتاريخ إصدار الفاتورة الحالية: ٢٠٢٦-٠٤-١٩\nCurrency AED\n8 notebook sets @ AED 40.00 = 320.00\nالصافي قبل الضريبة ٣٢٠٫٠٠\nVAT 5% AED 16.00\nإجمالي الفاتورة الحالية AED 336.00",
+    "expected": {
+      "invoice_id": "000582",
+      "issue_date": "2026-04-19",
+      "currency": "AED",
+      "subtotal": "320.00",
+      "tax": "16.00",
+      "total": "336.00"
+    }
   }
 ]

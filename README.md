@@ -4,7 +4,7 @@
 
 **Would your invoice reader extract GBP 450 or GBP 275?** Both appear on the same invoice. The customer has already paid GBP 175. The total is still GBP 450.
 
-Test an AI model, prompt, or rules engine against **16 fictional invoices** in Arabic, English, and mixed text. Check six fields per invoice, inspect mistakes in an offline HTML report, and catch regressions when you change your extractor. The evaluator uses only Python 3.10+ and its standard library. It makes no network requests and requires no API key.
+Test an AI model, prompt, or rules engine against **17 fictional invoices** in Arabic, English, and mixed text. Check six fields per invoice, inspect mistakes in an offline HTML report, and catch regressions when you change your extractor. The evaluator uses only Python 3.10+ and its standard library. It makes no network requests and requires no API key.
 
 ## Try it in one command
 
@@ -23,7 +23,7 @@ The demo starts with the answer key and deliberately changes four fields. Its fi
 | Bilingual invoice with a deposit receipt | `2026-01-26` | `2026-01-08` |
 | USD invoice with an AED conversion | `USD` | `AED` |
 
-The result is **92 of 96 fields correct** but only **12 of 16 invoices fully correct**. An arithmetic check alone catches just one of these mistakes. Expand a document in the report to compare its text with both sets of values.
+The result is **98 of 102 fields correct** but only **13 of 17 invoices fully correct**. An arithmetic check alone catches just one of these mistakes. Expand a document in the report to compare its text with both sets of values.
 
 ## Score your own extractor
 
@@ -79,7 +79,7 @@ The arithmetic check separately tests whether predicted subtotal plus tax equals
 
 ## Scope and contributions
 
-The collection covers 5 Arabic, 5 English, and 6 bilingual invoices across AED, AUD, EGP, EUR, GBP, SAR, and USD. It tests extraction from text after OCR. Images, tables as visual layouts, credit notes, and currencies requiring three decimal places are outside this version. The small public test set is useful for regression checks. Use a larger independent sample before estimating production accuracy.
+The collection covers 5 Arabic, 5 English, and 7 bilingual invoices across AED, AUD, EGP, EUR, GBP, SAR, and USD. It tests extraction from text after OCR. Images, tables as visual layouts, standalone credit note documents, and currencies requiring three decimal places are outside this version. The small public test set is useful for regression checks. Use a larger independent sample before estimating production accuracy.
 
 ## Pick a first contribution
 

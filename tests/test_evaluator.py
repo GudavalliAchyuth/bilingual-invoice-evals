@@ -49,6 +49,27 @@ class Cases(unittest.TestCase):
         self.assertEqual(report["summary"]["perfect_invoices"], len(self.cases))
         self.assertEqual(report["summary"]["balanced"], len(self.cases))
 
+    def test_historical_credit_reference_is_not_current_invoice(self):
+        key = "mixed-prior-credit-reference"
+        case = next(row for row in self.cases if row["id"] == key)
+        expected = case["expected"]
+        self.assertEqual(expected, {
+            "invoice_id": "000582", "issue_date": "2026-04-19", "currency": "AED",
+            "subtotal": "320.00", "tax": "16.00", "total": "336.00",
+        })
+        correct = {**expected, "invoice_id": "٠٠٠٥٨٢", "issue_date": "٢٠٢٦-٠٤-١٩"}
+        report = score([case], {key: correct})
+        self.assertEqual(report["summary"]["correct_fields"], 6)
+        self.assertTrue(report["cases"][0]["balanced"])
+        for field, historical_value in (("invoice_id", "٠٠٠٤١٧"), ("issue_date", "2026-04-02")):
+            with self.subTest(field=field):
+                wrong = {**correct, field: historical_value}
+                report = score([case], {key: wrong})
+                self.assertEqual(report["cases"][0]["errors"], {field: "Value differs"})
+                self.assertEqual(report["summary"]["correct_fields"], 5)
+                self.assertEqual(report["summary"]["perfect_invoices"], 0)
+                self.assertEqual(report["summary"]["balanced"], 1)
+
     def test_missing_document_counts_as_six_misses(self):
         del self.answers["ar-discount"]
         report = score(self.cases, self.answers)["summary"]
