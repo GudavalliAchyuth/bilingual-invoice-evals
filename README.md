@@ -1,6 +1,6 @@
 # Bilingual Invoice Evals
 
-[العربية](README.ar.md) · [Extraction prompt](examples/prompt.md) · [Contribute a case](CONTRIBUTING.md)
+[العربية](README.ar.md) · [Extraction prompt](examples/prompt.md) · [Benchmark protocol](docs/benchmark.md) · [Open tasks](https://github.com/hassan-IG/bilingual-invoice-evals/contribute) · [Version 1.0.0](CHANGELOG.md)
 
 **Would your invoice reader extract GBP 450 or GBP 275?** Both appear on the same invoice. The customer has already paid GBP 175. The total is still GBP 450.
 
@@ -81,7 +81,16 @@ The arithmetic check separately tests whether predicted subtotal plus tax equals
 
 The collection covers 5 Arabic, 5 English, and 6 bilingual invoices across AED, AUD, EGP, EUR, GBP, SAR, and USD. It tests extraction from text after OCR. Images, tables as visual layouts, credit notes, and currencies requiring three decimal places are outside this version. The small public test set is useful for regression checks. Use a larger independent sample before estimating production accuracy.
 
-Try adding an original fictional invoice where two dates share the same label in different languages, or a test where a bidirectional mark breaks a number. See [the contribution guide](CONTRIBUTING.md). Run all checks locally with the following command.
+## Pick a first contribution
+
+You can help without a paid account. Use the [contribution guide](CONTRIBUTING.md) and choose a problem that matches your experience.
+
+- **Arabic or accounting**. [Create an invoice with a misleading historical credit reference](https://github.com/hassan-IG/bilingual-invoice-evals/issues/1).
+- **Python or Unicode**. [Test direction marks inside Persian and Arabic numbers](https://github.com/hassan-IG/bilingual-invoice-evals/issues/5).
+- **Documentation**. [Make a cross-platform walkthrough](https://github.com/hassan-IG/bilingual-invoice-evals/issues/2).
+- **Reporting**. [Break down accuracy by language](https://github.com/hassan-IG/bilingual-invoice-evals/issues/3) or [show changes in the HTML report](https://github.com/hassan-IG/bilingual-invoice-evals/issues/4).
+
+If you have an idea, describe the failure in the issue before writing code. Use only invented examples. Run all checks locally with the following command.
 
 ```sh
 python3 -m unittest discover -s tests -v

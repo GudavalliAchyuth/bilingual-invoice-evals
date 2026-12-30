@@ -52,3 +52,7 @@ python3 evaluate.py score predictions-new.json --baseline predictions-old.json -
 ```
 
 تختبر الأداة نصوص الفواتير بعد تحويلها إلى نص مقروء. لا تقيس دقة قراءة الصور. إذا أردت المساهمة، استخدم فواتير خيالية من تأليفك واحرص على عدم نشر بيانات حقيقية.
+
+## شارك في تطوير الأداة
+
+يمكنك [كتابة فاتورة خيالية فيها مرجع لإشعار دائن قديم](https://github.com/hassan-IG/bilingual-invoice-evals/issues/1) أو [اختبار أثر اتجاه الكتابة على الأرقام](https://github.com/hassan-IG/bilingual-invoice-evals/issues/5). اشرح المشكلة بالعربية أو الإنجليزية في التعليقات قبل البدء. راجع [المهام المتاحة](https://github.com/hassan-IG/bilingual-invoice-evals/contribute) و[خطوات المقارنة بين نموذجين](docs/benchmark.md).
