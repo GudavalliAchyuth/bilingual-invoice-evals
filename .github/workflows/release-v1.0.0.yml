@@ -1,0 +1,46 @@
+name: Publish Bilingual Invoice Evals v1.0.0
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/release-v1.0.0.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: github.repository == 'hassan-IG/bilingual-invoice-evals' && github.event.before == '90b3f2899aa7aab6ef3bdb9ab14d77ab96b36f6a'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Publish the tested commit as v1.0.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh release create v1.0.0 --repo "$GITHUB_REPOSITORY" \
+            --target 90b3f2899aa7aab6ef3bdb9ab14d77ab96b36f6a \
+            --title "Bilingual Invoice Evals v1.0.0" \
+            --notes-file - <<'NOTES'
+          **Test an invoice reader in Arabic and English, locally and without an API key.**
+
+          This first release includes 16 fictional invoices across seven currencies, with 96 expected fields. It checks dates, references, amounts and currency codes, and identifies individual regressions when a prompt changes.
+
+          ## Try the demo
+
+          Download the source archive, extract it, and run these commands in the project directory with Python 3.10 or later.
+
+          ```sh
+          python3 -m unittest discover -s tests -v
+          python3 evaluate.py demo --html report.html
+          ```
+
+          Open `report.html` to inspect the four intentional errors. The demo illustrates scoring. It does not measure a model.
+
+          ## Test your own extractor
+
+          Use the [comparison guide](https://github.com/hassan-IG/bilingual-invoice-evals/blob/v1.0.0/docs/benchmark.md) to generate matched English and Arabic prompts. The evaluator tests text after OCR. These examples cannot establish production accuracy.
+
+          [Arabic guide](https://github.com/hassan-IG/bilingual-invoice-evals/blob/v1.0.0/README.ar.md) · [Open contributor tasks](https://github.com/hassan-IG/bilingual-invoice-evals/contribute) · [MIT license](https://github.com/hassan-IG/bilingual-invoice-evals/blob/v1.0.0/LICENSE)
+          NOTES
