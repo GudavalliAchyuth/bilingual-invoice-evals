@@ -21,3 +21,10 @@ class BlindPackets(unittest.TestCase):
         for source in (DATASET.read_text(encoding="utf-8"), "{}", '{"ar-discount":"text"}'):
             with self.subTest(source=source[:12]), self.assertRaises(ValueError):
                 make_packets(source, "```text\nA\n```\n```text\nB\n```")
+
+    def test_duplicate_document_ids_do_not_leak_invoice_text(self):
+        source = '{"doc-0123456789ab":"First invoice","doc-0123456789ab":"Second invoice"}'
+        with self.assertRaisesRegex(ValueError, "duplicate document ID") as error:
+            make_packets(source, "```text\nA\n```\n```text\nB\n```")
+        self.assertNotIn("First invoice", str(error.exception))
+        self.assertNotIn("Second invoice", str(error.exception))
