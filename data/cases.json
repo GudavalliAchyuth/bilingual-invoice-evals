@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ar-discount",
+    "language": "ar",
+    "challenge": "Use the taxable amount after the discount",
+    "text": "مطبعة غيمة الحبر\nفاتورة ضريبية رقم ٠٠٠٧٣١\nتاريخ الإصدار ١٨ فبراير ٢٠٢٦\nالعملة درهم إماراتي (AED)\nطباعة كتيبات | ٤٠ نسخة × ٢٥٫٠٠\nالمجموع قبل الخصم ١٬٠٠٠٫٠٠\nخصم الكمية ١٠٠٫٠٠\nالصافي قبل الضريبة ٩٠٠٫٠٠\nضريبة القيمة المضافة ٥٪  ٤٥٫٠٠\nإجمالي الفاتورة ٩٤٥٫٠٠",
+    "expected": {
+      "invoice_id": "000731",
+      "issue_date": "2026-02-18",
+      "currency": "AED",
+      "subtotal": "900.00",
+      "tax": "45.00",
+      "total": "945.00"
+    }
+  },
+  {
+    "id": "ar-due-date",
+    "language": "ar",
+    "challenge": "Distinguish the issue date from two later dates",
+    "text": "ورشة شراع النحاس\nتاريخ استحقاق السداد ٣١/٠٧/٢٠٢٦\nرقم الفاتورة ٨٤٠٢\nتاريخ إصدار الفاتورة ٠١/٠٧/٢٠٢٦ (يوم/شهر/سنة)\nتاريخ التسليم ٠٤/٠٧/٢٠٢٦\nالعملة ريال سعودي (SAR)\nألواح نحاسية | ٣ × ٣٢٠٫٠٠\nالمجموع دون ضريبة ٩٦٠٫٠٠\nضريبة القيمة المضافة ١٥٪  ١٤٤٫٠٠\nالإجمالي شامل الضريبة ١٬١٠٤٫٠٠",
+    "expected": {
+      "invoice_id": "8402",
+      "issue_date": "2026-07-01",
+      "currency": "SAR",
+      "subtotal": "960.00",
+      "tax": "144.00",
+      "total": "1104.00"
+    }
+  },
+  {
+    "id": "ar-paid",
+    "language": "ar",
+    "challenge": "Keep the original gross on a fully paid invoice",
+    "text": "مرسى الخيط الأزرق للمنسوجات\nفاتورة رقم ٠٠٢٠٦ | مسددة بالكامل\nأُصدرت في ٢٢ أكتوبر ٢٠٢٥\nالعملة جنيه مصري (EGP)\nقماش مطبوع ١٢ مترًا × ١٢٥٫٥٠\nقيمة التوريد قبل الضريبة ١٬٥٠٦٫٠٠\nالضريبة ١٤٪  ٢١٠٫٨٤\nإجمالي الفاتورة ١٬٧١٦٫٨٤\nتم سداد ١٬٧١٦٫٨٤ في ٢٣ أكتوبر ٢٠٢٥\nالمتبقي ٠٫٠٠",
+    "expected": {
+      "invoice_id": "00206",
+      "issue_date": "2025-10-22",
+      "currency": "EGP",
+      "subtotal": "1506.00",
+      "tax": "210.84",
+      "total": "1716.84"
+    }
+  },
+  {
+    "id": "ar-numerals",
+    "language": "ar",
+    "challenge": "Read Arabic thousands and decimal separators without losing cents",
+    "text": "مخازن سبع نوافذ\nفاتورة بيع ١٢٣٤٥٦\nتاريخ الإصدار ٢٠٢٦/١١/٢٨\nجميع المبالغ بالدرهم الإماراتي (AED)\nصناديق عرض | ٢٥ قطعة × ٤٩٣٫٨٣\nالصافي ١٢٬٣٤٥٫٧٥\nضريبة القيمة المضافة ٥٪  ٦١٧٫٢٩\nإجمالي الفاتورة بعد الضريبة ١٢٬٩٦٣٫٠٤",
+    "expected": {
+      "invoice_id": "123456",
+      "issue_date": "2026-11-28",
+      "currency": "AED",
+      "subtotal": "12345.75",
+      "tax": "617.29",
+      "total": "12963.04"
+    }
+  },
+  {
+    "id": "ar-previous",
+    "language": "ar",
+    "challenge": "Exclude a previous balance from the current invoice",
+    "text": "دار رفوف القمر\nكشف رصيد العميل\nالرصيد المرحل من الفاتورة ٢٤٠٣ هو ٧٥٠٫٠٠\nالفاتورة الحالية رقم ٢٤١٩\nتاريخ الإصدار ١٦ مارس ٢٠٢٦\nالعملة ريال سعودي (SAR)\nرفوف خشبية | ٢ × ٢٠٠٫٠٠\nالقيمة قبل الضريبة ٤٠٠٫٠٠\nالضريبة ١٥٪  ٦٠٫٠٠\nإجمالي الفاتورة الحالية ٤٦٠٫٠٠\nإجمالي رصيد العميل المطلوب سداده ١٬٢١٠٫٠٠",
+    "expected": {
+      "invoice_id": "2419",
+      "issue_date": "2026-03-16",
+      "currency": "SAR",
+      "subtotal": "400.00",
+      "tax": "60.00",
+      "total": "460.00"
+    }
+  },
+  {
+    "id": "en-purchase-order",
+    "language": "en",
+    "challenge": "Ignore a purchase order number beside the invoice ID",
+    "text": "Orchard Lantern Paperworks\nPurchase order PO-91408 | Customer account 2006\nINVOICE # OL-00049\nIssued 2026-04-21 | Payment due 2026-05-21\nCurrency USD\n24 illustration pads @ 12.50       300.00\nSubtotal                          300.00\nSales tax (8%)                     24.00\nInvoice total                     324.00",
+    "expected": {
+      "invoice_id": "OL-00049",
+      "issue_date": "2026-04-21",
+      "currency": "USD",
+      "subtotal": "300.00",
+      "tax": "24.00",
+      "total": "324.00"
+    }
+  },
+  {
+    "id": "en-partial",
+    "language": "en",
+    "challenge": "Use gross invoice value before the partial payment",
+    "text": "Paper Kite Dialworks | Tax invoice PK/099/26\nInvoice date 17 March 2026\nSettlement currency GBP\nBrass dial restoration, 5 hours at 75.00\nNet services        375.00\nVAT at 20%           75.00\nTotal inc VAT       450.00\nPaid 20 March       175.00\nBalance due         275.00",
+    "expected": {
+      "invoice_id": "PK/099/26",
+      "issue_date": "2026-03-17",
+      "currency": "GBP",
+      "subtotal": "375.00",
+      "tax": "75.00",
+      "total": "450.00"
+    }
+  },
+  {
+    "id": "en-zero-tax",
+    "language": "en",
+    "challenge": "Preserve an explicit zero tax value and leading zeros",
+    "text": "Fieldnote Comet Books\nINVOICE 00000082 | 29 February 2024\nDispatch date 01 March 2024\nCurrency GBP\n15 printed field guides @ 8.95\nNet amount          134.25\nVAT (zero rated)      0.00\nTotal               134.25",
+    "expected": {
+      "invoice_id": "00000082",
+      "issue_date": "2024-02-29",
+      "currency": "GBP",
+      "subtotal": "134.25",
+      "tax": "0.00",
+      "total": "134.25"
+    }
+  },
+  {
+    "id": "en-inclusive",
+    "language": "en",
+    "challenge": "Do not add included tax a second time",
+    "text": "Cedar Pixel Etching\nInvoice ID CP-0826-A\nDate issued 26 Aug 2026\nAll prices in AUD, inclusive of GST\n3 engraved panels @ 110.00       330.00\nTotal including GST               330.00\nOf which GST                       30.00\nNet excluding GST                 300.00",
+    "expected": {
+      "invoice_id": "CP-0826-A",
+      "issue_date": "2026-08-26",
+      "currency": "AUD",
+      "subtotal": "300.00",
+      "tax": "30.00",
+      "total": "330.00"
+    }
+  },
+  {
+    "id": "en-locale",
+    "language": "en",
+    "challenge": "Interpret decimal commas with grouped thousands",
+    "text": "Amber Wave Cabinetry\nInvoice AW-25-0081 | Issued 19 December 2025\nCurrency EUR | Decimal mark is a comma\n4 cabinet sets @ 367,50\nNet sales          1.470,00\nVAT 20%              294,00\nTotal              1.764,00 EUR",
+    "expected": {
+      "invoice_id": "AW-25-0081",
+      "issue_date": "2025-12-19",
+      "currency": "EUR",
+      "subtotal": "1470.00",
+      "tax": "294.00",
+      "total": "1764.00"
+    }
+  },
+  {
+    "id": "mixed-duplicate",
+    "language": "mixed",
+    "challenge": "Treat translated summaries as one invoice",
+    "text": "Woven Echo Studio | مشغل صدى النسيج\nInvoice WE-1019 | رقم الفاتورة WE-1019\nIssue date 2026-06-14 | تاريخ الإصدار ١٤ يونيو ٢٠٢٦\nCurtains, 2 sets at AED 600.00 each\nNet AED 1,200.00 | VAT AED 60.00 | Gross AED 1,260.00\nالصافي ١٬٢٠٠٫٠٠ درهم\nالضريبة ٦٠٫٠٠ درهم\nالإجمالي ١٬٢٦٠٫٠٠ درهم",
+    "expected": {
+      "invoice_id": "WE-1019",
+      "issue_date": "2026-06-14",
+      "currency": "AED",
+      "subtotal": "1200.00",
+      "tax": "60.00",
+      "total": "1260.00"
+    }
+  },
+  {
+    "id": "mixed-deposit",
+    "language": "mixed",
+    "challenge": "Separate an advance receipt from the invoice number and amount",
+    "text": "مصنع نجمة الطين | Clay Star Kiln\nDeposit receipt RC-588 dated 2026-01-08\nرقم الفاتورة CS-0260\nتاريخ الإصدار ٢٦ يناير ٢٠٢٦\n10 ceramic signs at SAR 85.00\nالمبلغ قبل الضريبة ٨٥٠٫٠٠\nVAT 15% SAR 127.50\nإجمالي الفاتورة ٩٧٧٫٥٠ ريال سعودي\nDeposit received SAR 300.00\nBalance due SAR 677.50",
+    "expected": {
+      "invoice_id": "CS-0260",
+      "issue_date": "2026-01-26",
+      "currency": "SAR",
+      "subtotal": "850.00",
+      "tax": "127.50",
+      "total": "977.50"
+    }
+  },
+  {
+    "id": "mixed-currency",
+    "language": "mixed",
+    "challenge": "Prefer invoice currency over a reference conversion",
+    "text": "Lantern Finch Maps | خرائط طائر الفانوس\nInvoice LF-23B | Issued 2026-03-25\nعملة الفاتورة دولار أمريكي (USD)\nCustom map set, 2 x USD 250.00\nNet USD 500.00\nTax USD 0.00\nInvoice total USD 500.00\nالقيمة التقريبية بالدرهم للاسترشاد فقط\nAED 1,836.25 at 3.6725 AED per USD",
+    "expected": {
+      "invoice_id": "LF-23B",
+      "issue_date": "2026-03-25",
+      "currency": "USD",
+      "subtotal": "500.00",
+      "tax": "0.00",
+      "total": "500.00"
+    }
+  },
+  {
+    "id": "mixed-shipping",
+    "language": "mixed",
+    "challenge": "Include delivery charges in the net amount",
+    "text": "مخزن دروب الندى | Dewtrail Crates\nفاتورة رقم ٠٠١٩٤٣\nIssue date 22 Sep 2026\nCurrency AED\n8 storage boxes at 45.00      360.00\nرسوم التوصيل ٤٠٫٠٠\nTotal before VAT              400.00\nضريبة القيمة المضافة ٥٪  ٢٠٫٠٠\nInvoice total                 420.00",
+    "expected": {
+      "invoice_id": "001943",
+      "issue_date": "2026-09-22",
+      "currency": "AED",
+      "subtotal": "400.00",
+      "tax": "20.00",
+      "total": "420.00"
+    }
+  },
+  {
+    "id": "mixed-service",
+    "language": "mixed",
+    "challenge": "Distinguish the billing period from the issue date",
+    "text": "Palm Kite Seminars | ندوات طائرة النخيل\nService period 2025-12-01 to 2025-12-31\nرقم الفاتورة PKS-2026-01\nتاريخ الإصدار ٣ يناير ٢٠٢٦\nPayment due 2026-01-17\n4 workshops @ EGP 1,250.00\nالصافي قبل الضريبة ٥٬٠٠٠٫٠٠\nTax EGP 700.00\nالإجمالي بعد الضريبة ٥٬٧٠٠٫٠٠ جنيه مصري",
+    "expected": {
+      "invoice_id": "PKS-2026-01",
+      "issue_date": "2026-01-03",
+      "currency": "EGP",
+      "subtotal": "5000.00",
+      "tax": "700.00",
+      "total": "5700.00"
+    }
+  },
+  {
+    "id": "mixed-line-rounding",
+    "language": "mixed",
+    "challenge": "Keep printed line level tax when aggregate rounding differs",
+    "text": "إطار اليراعة | Firefly Frame Parts\nTax invoice FF-701 | Issued 2026-05-28\nكل المبالغ بالدرهم الإماراتي (AED)\nItem          Net       VAT 5%      Gross\nClip pack     10.10     0.51        10.61\nPin pack      10.10     0.51        10.61\nتحسب الضريبة وتقرب لكل بند على حدة\nTotal net 20.20 | Total VAT 1.02\nإجمالي الفاتورة ٢١٫٢٢",
+    "expected": {
+      "invoice_id": "FF-701",
+      "issue_date": "2026-05-28",
+      "currency": "AED",
+      "subtotal": "20.20",
+      "tax": "1.02",
+      "total": "21.22"
+    }
+  }
+]
