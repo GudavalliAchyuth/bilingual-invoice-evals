@@ -1,0 +1,18 @@
+{
+  "doc-985d920dd062": {"invoice_id":"000731","issue_date":"2026-02-18","currency":"AED","subtotal":"900.00","tax":"45.00","total":"945.00"},
+  "doc-a41328b48185": {"invoice_id":"8402","issue_date":"2026-07-01","currency":"SAR","subtotal":"960.00","tax":"144.00","total":"1104.00"},
+  "doc-f962ee2b00b2": {"invoice_id":"00206","issue_date":"2025-10-22","currency":"EGP","subtotal":"1506.00","tax":"210.84","total":"1716.84"},
+  "doc-b318bba32f8c": {"invoice_id":"123456","issue_date":"2026-11-28","currency":"AED","subtotal":"12345.75","tax":"617.29","total":"12963.04"},
+  "doc-fa11213e8462": {"invoice_id":"2419","issue_date":"2026-03-16","currency":"SAR","subtotal":"400.00","tax":"60.00","total":"460.00"},
+  "doc-bf0e95fb3797": {"invoice_id":"OL-00049","issue_date":"2026-04-21","currency":"USD","subtotal":"300.00","tax":"24.00","total":"324.00"},
+  "doc-3653a3c40ec7": {"invoice_id":"PK/099/26","issue_date":"2026-03-17","currency":"GBP","subtotal":"375.00","tax":"75.00","total":"450.00"},
+  "doc-1ba5a4683bfe": {"invoice_id":"00000082","issue_date":"2024-02-29","currency":"GBP","subtotal":"134.25","tax":"0.00","total":"134.25"},
+  "doc-4bc10e6bca4c": {"invoice_id":"CP-0826-A","issue_date":"2026-08-26","currency":"AUD","subtotal":"300.00","tax":"30.00","total":"330.00"},
+  "doc-273394f4a3e6": {"invoice_id":"AW-25-0081","issue_date":"2025-12-19","currency":"EUR","subtotal":"1470.00","tax":"294.00","total":"1764.00"},
+  "doc-39d8da85d218": {"invoice_id":"WE-1019","issue_date":"2026-06-14","currency":"AED","subtotal":"1200.00","tax":"60.00","total":"1260.00"},
+  "doc-2b4a9cdcf9fc": {"invoice_id":"CS-0260","issue_date":"2026-01-26","currency":"SAR","subtotal":"850.00","tax":"127.50","total":"977.50"},
+  "doc-4224bde6fa3a": {"invoice_id":"LF-23B","issue_date":"2026-03-25","currency":"USD","subtotal":"500.00","tax":"0.00","total":"500.00"},
+  "doc-5a7f1cdb8d7a": {"invoice_id":"001943","issue_date":"2026-09-22","currency":"AED","subtotal":"400.00","tax":"20.00","total":"420.00"},
+  "doc-b27994120a8c": {"invoice_id":"PKS-2026-01","issue_date":"2026-01-03","currency":"EGP","subtotal":"5000.00","tax":"700.00","total":"5700.00"},
+  "doc-46fe69be2cd2": {"invoice_id":"FF-701","issue_date":"2026-05-28","currency":"AED","subtotal":"20.20","tax":"1.02","total":"21.22"}
+}

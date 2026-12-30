@@ -2,9 +2,11 @@
 
 A fair comparison uses the same invoices, the same prompt and the same scoring rules. This protocol is for v1.0.0. Use only the synthetic examples provided here.
 
+[View the first results and raw predictions](../benchmarks/v1.0.0/README.md). Keep this page and the predictions out of the model input.
+
 ## Prepare one blind packet per prompt language
 
-Run these commands from the project root in a new directory containing a clean copy of this release. On Windows, replace `python3` with `py -3` if needed.
+Download and extract [v1.0.0](https://github.com/hassan-IG/bilingual-invoice-evals/archive/refs/tags/v1.0.0.zip) first. The main branch can contain additional invoices. Run these commands from the extracted release directory. On Windows, replace `python3` with `py -3` if needed.
 
 ```sh
 python3 -m unittest discover -s tests -v
